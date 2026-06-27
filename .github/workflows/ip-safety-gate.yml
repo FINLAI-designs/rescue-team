@@ -1,0 +1,18 @@
+name: IP Safety Gate
+
+# Maintainer-side guard. Scans the repo for any internal/IP string before it can
+# reach a published release. End users never see or run this.
+
+on:
+  push:
+  pull_request:
+  release:
+    types: [created]
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run IP-safety scan
+        run: bash install/ip_safety_scan.sh
