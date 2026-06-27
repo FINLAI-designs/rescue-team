@@ -67,6 +67,8 @@ plain-language guide to the one or two things worth installing once.
 We build **NoRisk**, a security product, and we spend a lot of time making AI agents
 behave. These two add-ons are a small thank-you to the community — free, forever.
 
+Learn more: <https://financial-analytics.eu>
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Take it, use it, fork it, no strings.

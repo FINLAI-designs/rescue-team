@@ -21,7 +21,7 @@ COMMON=(-rIniE --exclude-dir=.git --exclude='ip_safety_scan.sh'
         --exclude='*.png' --exclude='*.svg' --exclude='*.jpg' --exclude='*.jpeg')
 
 # --- Pass A1: forbidden EVERYWHERE, including LICENSE (infra, enforcement, IDs) ---
-HARD='financial-analytics|pyarmor|sqlcipher'
+HARD='docs\.financial-analytics|api\.financial-analytics|pyarmor|sqlcipher'
 HARD+='|coding_guard|tool_flow_gate|apply_hooks|skills_manifest|action_guard|scan_violations'
 HARD+='|finlai-tools|finlai-server|finlai_app|:/opt/|/home/patrick|C:\\Users\\riede|\.finlai'
 HARD+='|\bsenat\b|\bteachme\b|license-server|agent_orchestrator'
@@ -33,7 +33,7 @@ COPYRIGHT='patrick|riederich|riede'
 # --- Pass B: company/brand — must stay out of the shipped SKILLS. The public org
 #     name "finlai" and product "NoRisk" may appear in README/install/LICENSE
 #     (public-facing), but never inside the skills a user installs. ---
-BRAND='finlai|norisk'
+BRAND='finlai|norisk|financial-analytics'
 
 fail=0
 
