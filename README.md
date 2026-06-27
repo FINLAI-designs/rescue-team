@@ -30,7 +30,7 @@ Open Claude Code, paste this one message to your helper, and press enter:
 
 > Please set me up with the **Rescue Team** skills. I'm not technical, so do it all
 > yourself and tell me when it's ready. Follow the steps here:
-> `https://raw.githubusercontent.com/<ORG>/rescue-team/main/install/AGENT_INSTALL.md`
+> `https://raw.githubusercontent.com/FINLAI-designs/rescue-team/main/install/AGENT_INSTALL.md`
 
 That's it. Your helper checks your setup, downloads the two add-ons, puts them where
 it can find them, and tells you they're ready. Then just type **`/opener`** when you
@@ -66,8 +66,6 @@ plain-language guide to the one or two things worth installing once.
 
 We build **NoRisk**, a security product, and we spend a lot of time making AI agents
 behave. These two add-ons are a small thank-you to the community — free, forever.
-
-Learn more: `<add your NoRisk link here>`
 
 ## License
 

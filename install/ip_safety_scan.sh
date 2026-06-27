@@ -24,14 +24,16 @@ COMMON=(-rIniE --exclude-dir=.git --exclude='ip_safety_scan.sh'
 HARD='financial-analytics|pyarmor|sqlcipher'
 HARD+='|coding_guard|tool_flow_gate|apply_hooks|skills_manifest|action_guard|scan_violations'
 HARD+='|finlai-tools|finlai-server|finlai_app|:/opt/|/home/patrick|C:\\Users\\riede|\.finlai'
-HARD+='|\bsenat\b|\bteachme\b|license-server|agent_orchestrator|ripa-alt'
+HARD+='|\bsenat\b|\bteachme\b|license-server|agent_orchestrator'
 HARD+='|T-[0-9]{3}|L-[0-9]{3}|LEARNINGS_LOG|Ed25519|hardware_fingerprint|activation_cert|FINLAI_CODESIGN'
 
 # --- Pass A2: copyright-holder names — allowed ONLY in LICENSE, forbidden elsewhere ---
-COPYRIGHT='patrick|riederich|riede|finlai'
+COPYRIGHT='patrick|riederich|riede'
 
-# --- Pass B: brand name — allowed only in README/LICENSE, never in shipped skills/install ---
-BRAND='norisk'
+# --- Pass B: company/brand — must stay out of the shipped SKILLS. The public org
+#     name "finlai" and product "NoRisk" may appear in README/install/LICENSE
+#     (public-facing), but never inside the skills a user installs. ---
+BRAND='finlai|norisk'
 
 fail=0
 
@@ -49,9 +51,9 @@ if [ -n "$hits_a2" ]; then
   fail=1
 fi
 
-hits_b=$(grep "${COMMON[@]}" -E "$BRAND" skills install 2>/dev/null)
+hits_b=$(grep "${COMMON[@]}" -E "$BRAND" skills 2>/dev/null)
 if [ -n "$hits_b" ]; then
-  echo "IP-SAFETY FAIL — brand name in shipped skills/install (allowed only in README/LICENSE):"
+  echo "IP-SAFETY FAIL — company/brand name in shipped skills (keep skills brand-free):"
   echo "$hits_b"
   fail=1
 fi

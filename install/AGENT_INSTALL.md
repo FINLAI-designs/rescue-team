@@ -44,9 +44,9 @@ they do):
 Fetch each file and save it as `SKILL.md` in its matching folder (keep the filename
 exactly `SKILL.md`):
 
-- `https://raw.githubusercontent.com/<ORG>/rescue-team/main/skills/opener/SKILL.md`
+- `https://raw.githubusercontent.com/FINLAI-designs/rescue-team/main/skills/opener/SKILL.md`
   → save to `~/.claude/skills/opener/SKILL.md`
-- `https://raw.githubusercontent.com/<ORG>/rescue-team/main/skills/finalize/SKILL.md`
+- `https://raw.githubusercontent.com/FINLAI-designs/rescue-team/main/skills/finalize/SKILL.md`
   → save to `~/.claude/skills/finalize/SKILL.md`
 
 Use your web-fetch tool. If you cannot fetch URLs, tell the user and offer to let
